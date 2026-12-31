@@ -1,3 +1,4 @@
+// FITUR DOTS SLIDE
 const carousel = document.getElementById("carousel");
 const slides = document.querySelectorAll(".slide");
 const dotsBox = document.getElementById("dots");
@@ -25,3 +26,16 @@ const observer = new IntersectionObserver((entries) => {
   }, { root: carousel, threshold: 0.6 });
 
     slides.forEach((slide) => observer.observe(slide));
+
+
+
+
+// FITUR ZOOM IN OUT FOR IMG
+const pFoto = document.querySelectorAll('.slide');
+
+pFoto.forEach((foto) => {
+  foto.addEventListener('click', (e) => {
+    const foto = e.target.closest('img');
+    foto.classList.toggle('scale-115')
+  });
+});
