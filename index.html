@@ -50,53 +50,54 @@
   <main>
       <!-- HERO PEMBUKA -->
     <section class="relative py-20 bg-background min-h-dvh">
-      <div class="container w-full flex flex-col gap-4">
+      <div class="container w-full flex flex-col gap-5">
         <div class="">
           <div class="flex items-center gap-3">
             <span class="h-px w-8 bg-accent-gold"></span>
           <p class="text-xs tracking-widest uppercase font-sans text-primary">makeup artist ● cirebon</p>
           </div>
-          <h1 class="mt-3 font-serif text-5xl text-primary font-bold ">Carin MakeUp</h1>
-          <p class=" font-serif text-4xl mt-1 font-medium max-w-sm">Menghiasi hari <span class="inline-block mt-1 italic font-serif text-4xl font-medium bg-gradient-to-tr from-accent-gold to-primary bg-clip-text text-transparent py-px">bahagiamu</span></p>
+          <h1 class="mt-3 font-serif text-5xl text-primary font-black ">Carin MakeUp</h1>
+          <p class=" font-serif text-4xl mt-1 font-medium max-w-sm">Menghiasi <span class="inline-block mt-1 font-serif text-4xl font-medium bg-gradient-to-tr from-accent-gold to-primary bg-clip-text text-transparent py-px font-black">hari bahagiamu</span></p>
           <p class="mt-5 text-base max-w-md leading-relaxed text-ink">
           Soft glam flawless yang bikin kamu pangling di hari spesial,
           tetap fresh, ringan, dan tahan lama. Cocok untuk wisuda,
           lamaran, hingga wedding di Cirebon dan sekitarnya.
           </p>
-          <div class="inline-flex gap-3">
+          <div class="inline-flex gap-4">
              <button class="group text-xs flex items-center gap-2 bg-primary rounded-full text-background w-[147.758px]  mt-10 px-6 py-3 shadow-brand transition-all duration-300 hover:-translate-y-0.5 hover:brightness-90">Booking Sekarang <span>→</span></button>
-              <button class="group text-xs flex items-center justify-center gap-2 bg-background border-1 border-solid rounded-full text-primary w-[147.758px]  mt-10 px-6 py-3 shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:brightness-90">Lihat Layanan</button>
+              <button class="group text-xs flex items-center justify-center gap-2 bg-background border-1 border-solid rounded-full text-primary w-[147.758px]  mt-10 px-6 py-3 shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:brightness-90">Lihat Galery</button>
           </div>
         </div>
         <div class="">
-          <div class="relative w-full">
+          <div class="relative w-full ">
 
     <!-- RAK GESER: flex bikin kotak-kotaknya berjejer ke samping -->
-    <div id="carousel" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [scrollbar-width:none] rounded-t-full">
+          <div id="carousel" class="flex border-4 border-accent-gold overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [scrollbar-width:none] rounded-t-full rounded-bl-full shadow-brand">
 
       <!-- KOTAK 1 -->
-      <div class="slide min-w-full snap-center">
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 1" class="h-[500px] w-full object-cover" />
-      </div>
+            <div class="slide min-w-full snap-center">
+             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 1" class="h-[400px] w-full object-cover" />
+           </div>
 
       <!-- KOTAK 2 -->
-      <div class="slide min-w-full snap-center">
-        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 2" class="h-[500px] w-full object-cover" />
-      </div>
+            <div class="slide min-w-full snap-center">
+              <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 2" class="h-[400px] w-full object-cover" />
+           </div>
 
       <!-- KOTAK 3 -->
-      <div class="slide min-w-full snap-center">
-        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 3" class="h-[500px] w-full object-cover" />
-      </div>
+            <div class="slide min-w-full snap-center">
+              <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 3" class="h-[400px] w-full object-cover" />
+            </div>
 
       <!-- KOTAK 4 -->
-      <div class="slide min-w-full snap-center">
-        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 4" class="h-[500px] w-full object-cover" />
-      </div>
+            <div class="slide min-w-full snap-center">
+              <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 4" class="h-[400px] w-full object-cover" />
+            </div>
 
-    </div>
+          </div>
+          <div id="dots" class="absolute bottom-5 left-1/2 flex -translate-x-1/2 gap-2 items-center"></div>
+          </div>
         </div>
-      </div>
     </section>
       <!--HERO PENUTUP -->
   </main>
