@@ -49,11 +49,13 @@
 
   <main>
       <!-- HERO PEMBUKA -->
-    <section class="-z-2 relative overflow-hidden py-20 bg-background min-h-dvh">
-      <div class="absolute h-150 w-150 bg-accent-gold/25 rotate-45 -top-75 -left-75 -z-1 blur-3xl "></div>
-      <div class="absolute h-150 w-150 bg-accent-gold/25 rotate-45 -bottom-75 -right-75 -z-1 blur-3xl "></div>
-      <div class=" container w-full flex flex-col gap-5">
-        <div class="">
+    <section class="relative overflow-hidden py-20 bg-background min-h-dvh md:flex md:items-center">
+      
+      <div class="relative container w-full flex flex-col gap-5 md:flex-row">
+        <div class="absolute h-150 w-150 bg-accent-gold/25 rotate-45 -top-75 -left-75 -z-0 blur-3xl  md:rotate-0 md:top-0 md:-left-60 md:blur-3xl md:w-100 md:h-100"></div>
+        <div class="absolute h-150 w-150 bg-accent-gold/25 rotate-45 -bottom-75 -right-75 -z-0 blur-3xl md:rotate-0 md:top-0 md:-right-60 md:blur-3xl md:w-100 md:h-100"></div>
+        <!-- FIRST PART OF HERO SECTION-->
+        <div class=" flex-1 flex flex-col justify-center">
           <div class="flex items-center gap-3">
             <span class="h-px w-8 bg-accent-gold"></span>
           <p class="text-xs tracking-widest uppercase font-sans text-primary">makeup artist ● cirebon</p>
@@ -70,9 +72,10 @@
               <button class="group text-xs flex items-center justify-center gap-2 bg-background border-1 border-solid rounded-full text-primary w-[147.758px]  mt-10 px-6 py-3 shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:brightness-90">Lihat Galery</button>
           </div>
         </div>
-        <div class="">
+        <!-- LAST PART OF HERO SECTION-->
+        <div class="flex-1 items-center">
           <div class="relative w-full ">
-          <div id="carousel" class="flex border-4 border-accent-gold overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [scrollbar-width:none] rounded-t-full rounded-bl-full shadow-brand">
+          <div id="carousel" class="flex border-4 border-accent-gold overflow-x-auto snap-x  snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [scrollbar-width:none] rounded-t-full rounded-bl-full shadow-brand">
 
       <!-- GAMBAR 1 -->
             <div class="slide min-w-full overflow-hidden snap-center">
@@ -93,7 +96,6 @@
             <div class="slide min-w-full overflow-hidden snap-center">
               <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 4" class="h-[400px] w-full object-cover transition-transform duration-300" />
             </div>
-
           </div>
           <div id="dots" class="absolute bottom-5 left-1/2 flex -translate-x-1/2 gap-2 items-center"></div>
           </div>
