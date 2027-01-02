@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style type="text/tailwindcss">
   @theme {
@@ -52,62 +52,65 @@
       <!-- HERO PEMBUKA -->
     <section class="relative overflow-hidden py-20 bg-background min-h-dvh md:flex md:items-center">
       
-      <div class="relative container w-full flex flex-col gap-5 md:flex-row">
-        <div class="absolute h-150 w-150 bg-accent-gold/25 rotate-45 -top-75 -left-75 -z-0 blur-3xl  md:rotate-0 md:top-0 md:-left-60 md:blur-3xl md:w-100 md:h-100"></div>
+      <div class="absolute h-150 w-150 bg-accent-gold/25 rotate-45 -top-75 -left-75  blur-3xl  md:rotate-0 md:top-0 md:-left-60 md:blur-3xl md:w-100 md:h-100"></div>
         <div class="absolute h-150 w-150 bg-accent-gold/25 rotate-45 -bottom-75 -right-75 -z-0 blur-3xl md:rotate-0 md:top-0 md:-right-60 md:blur-3xl md:w-100 md:h-100"></div>
+      
+      <div class="relative container md:px-8 w-full flex flex-col justify-between gap-5 md:flex-row md:gap-12 lg:gap-16 z-10">
+        
         <!-- FIRST PART OF HERO SECTION-->
         <div class=" flex-1 flex flex-col justify-center">
           <div class="flex items-center gap-3">
-            <span class="h-px w-8 bg-accent-gold"></span>
-          <p class="text-xs tracking-widest uppercase font-elegant text-primary">makeup artist ● cirebon</p>
+            <span class="h-px w-8 bg-accent-gold md:h-px md:w-10"></span>
+          <p class="text-xs tracking-widest uppercase font-elegant text-primary md:text-sm">makeup artist ● cirebon</p>
           </div>
-          <h1 class="mt-3 font-serif text-5xl text-primary font-black ">Carin MakeUp</h1>
-          <p class=" font-serif text-4xl mt-1 font-medium max-w-sm">Menghiasi <span class="inline-block mt-1 font-serif text-4xl font-medium bg-gradient-to-tr from-accent-gold to-primary bg-clip-text text-transparent py-px font-black">hari bahagiamu</span></p>
-          <p class="mt-5 max-w-md leading-relaxed font-elegant text-zinc-950 font-light">
+          <h1 class="mt-4 font-serif text-5xl text-primary leading-[1.05] font-black md:text-6xl lg:text-7xl">Carin MakeUp</h1>
+          <p class=" font-serif text-4xl mt-2 font-medium max-w-md leading-[1.15] md:text-5xl">Menghiasi <span class="inline-block font-serif font-medium bg-gradient-to-tr from-accent-gold to-primary bg-clip-text text-transparent pb-1 font-black">hari bahagiamu</span></p>
+          <p class="mt-5 max-w-md leading-relaxed font-elegant text-zinc-950 font-light md:text-lg lg:max-w-lg">
           Soft glam flawless yang bikin kamu pangling di hari spesial,
           tetap fresh, ringan, dan tahan lama. Cocok untuk wisuda,
           lamaran, hingga wedding di Cirebon dan sekitarnya.
           </p>
-          <div class="inline-flex jutify-center gap-2 mt-10">
-             <button class="z-10 group text-xs flex items-center justify-center flex-nowrap gap-2 bg-primary rounded-full text-background w-[170px] py-3 shadow-brand transition-all duration-300 hover:bg-primary/80 hover:translate-y-1 active:bg-primary/60"> <span class="whitespace-nowrap">Booking Sekarang</span><span>→</span></button>
-              <button class="z-10 group text-xs flex items-center justify-center flex-nowrap gap-2 bg-background border-1 border-solid rounded-full text-primary w-[170px] py-3 shadow-lg transition-all duration-30 active:bg-zinc-100 hover:translate-y-1 ">Lihat Galery</button>
+          <div class="flex gap-2 mt-10">
+             <button class="text-xs flex justify-center items-center flex-1 gap-2 bg-primary rounded-full text-background py-3 shadow-brand transition-all duration-300 hover:bg-primary/80 hover:translate-y-1 active:bg-primary/60 md:w-auto md:text-sm md:px-7 md:py-3.5 max-w-md"> <span class="whitespace-nowrap">Booking Sekarang</span><span>→</span></button>
+              <button class="text-xs flex justify-center items-center flex-1 gap-2 bg-background border-1 border-solid rounded-full text-primary py-3 shadow-lg transition-all duration-300 active:bg-zinc-100 hover:translate-y-1 md:w-auto md:text-sm md:px-7 md:py-3.5 max-w-md">Lihat Galery</button>
           </div>
         </div>
         <!-- LAST PART OF HERO SECTION-->
-        <div class="flex-1 items-center">
+        <div class="flex-1 ">
           <div class="relative w-full ">
           <div id="carousel" class="flex border-4 border-accent-gold overflow-x-auto snap-x  snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [scrollbar-width:none] rounded-t-full rounded-bl-full shadow-brand">
 
             <!-- GAMBAR 1 -->
             <div class="slide min-w-full overflow-hidden snap-center">
-             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 1" class="zoomable h-[400px] w-full object-cover transition-transform duration-300 " />
+             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 1" class="zoomable h-[400px] w-full object-cover transition-transform duration-300 md:h-[520px] lg:h-[600px] " />
            </div>
 
             <!-- GAMBAR 2 -->
             <div class="slide min-w-full overflow-hidden snap-center">
-              <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 2" class="zoomable h-[400px] w-full object-cover transition-transform duration-300" />
+              <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 2" class="zoomable h-[400px] w-full object-cover transition-transform duration-300 md:h-[520px] lg:h-[600px]" />
            </div>
 
             <!-- GAMBAR 3 -->
-            <div class=" slide min-w-full overflow-hidden snap-center transition-transform duration-3">
-              <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 3" class="zoomable h-[400px] w-full object-cover transition-transform duration-300" />
+            <div class=" slide min-w-full overflow-hidden snap-center">
+              <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 3" class="zoomable h-[400px] w-full object-cover transition-transform duration-300 md:h-[520px] lg:h-[600px]" />
             </div>
 
            <!-- GAMBAR 4 -->
             <div class="slide min-w-full overflow-hidden snap-center">
-              <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 4" class="zoomable h-[400px] w-full object-cover transition-transform duration-300" />
+              <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80&auto=format&fit=crop" alt="Pengantin 4" class="zoomable h-[400px] w-full object-cover transition-transform duration-300 md:h-[520px] lg:h-[600px]" />
             </div>
           </div>
+          
           <!-- FLORAL CORNER IMAGES -->
-          <div class="pointer-event-none absolute -bottom-5 left-75 md:left-140">
-              <img src="floral-images/floral1.png" alt="Floral Corner 1" class="h-15 w-15" />
+          <div class="pointer-events-none absolute -bottom-5 -right-4">
+              <img src="floral-images/floral1.png" alt="Floral Corner 1" class="h-15 w-15 md:h-20 md:w-20 lg:h-25 lg:w-25" />
           </div>
-          <div class="pointer-event-none absolute top-12 -left-3 md:-left-2">
-              <img src="floral-images/floral2.png" alt="Floral Corner 2" class="h-70 w-25" />
+          <div class="pointer-events-none absolute top-12 -left-3 md:top-20">
+              <img src="floral-images/floral2.png" alt="Floral Corner 2" class="h-70 w-25 md:h-75 md:w-30 lg:h-80 lg:w-35" />
           </div>
-            
           <div id="dots" class="absolute bottom-5 left-1/2 flex -translate-x-1/2 gap-2 items-center"></div>
           </div>
+         </div>
         </div>
     </section>
       <!--HERO PENUTUP -->
