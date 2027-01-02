@@ -31,11 +31,16 @@ const observer = new IntersectionObserver((entries) => {
 
 
 // FITUR ZOOM IN OUT FOR IMG
-const pFoto = document.querySelectorAll('.slide');
+const pFoto = document.querySelectorAll('.zoomable');
 
 pFoto.forEach((foto) => {
-  foto.addEventListener('click', (e) => {
-    const foto = e.target.closest('img');
-    foto.classList.toggle('scale-115')
+  foto.addEventListener('click', () => {
+    const fZoom = foto.classList.contains('scale-110');
+    
+    pFoto.forEach(f => f.classList.remove('scale-110'));
+    
+    if(!fZoom){
+      foto.classList.add('scale-110')
+    }
   });
 });
